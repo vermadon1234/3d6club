@@ -1,0 +1,114 @@
+Create a high-end, premium website for a brand called "6 Club".
+
+Position the brand as an exclusive, real-world inspired luxury club and membership-based community platform.
+
+The website should feel like a private elite club where members can join, explore, and be part of a sophisticated environment. It must NOT include any elements related to gambling, betting, gaming for money, or rewards.
+
+Overall Style:
+- Luxury, minimal, and elegant design
+- Premium brand feel like Soho House, private business clubs, or elite lounges
+- Clean UI with smooth animations
+- Focus on exclusivity and trust
+
+Color Theme:
+- Black, white, deep blue, and gold accents
+- Soft shadows, premium typography
+- No flashy or casino-style colors
+
+---
+
+## Homepage Sections:
+
+### 1. Hero Section:
+Headline: "Welcome to 6 Club"
+Subheading: "An exclusive members-only club for modern lifestyle, connection, and experiences"
+CTA Buttons:
+- "Apply for Membership"
+- "Explore the Club"
+
+Add a premium background (luxury lounge, modern workspace, or elegant interior feel)
+
+---
+
+### 2. About Section:
+Describe 6 Club as a premium lifestyle and digital community platform where like-minded individuals connect, explore ideas, and engage in a refined environment.
+
+---
+
+### 3. Membership Section:
+Explain membership benefits:
+- Access to exclusive content
+- Private community environment
+- Curated experiences
+- Priority access features
+
+IMPORTANT:
+Do NOT mention money, rewards, earnings, or betting.
+
+---
+
+### 4. Club Experience Section:
+Highlight:
+- Modern digital experience
+- Community interaction
+- Premium access environment
+- Seamless and secure platform
+
+---
+
+### 5. Lifestyle & Insights Section:
+Add blog-style content:
+- "What is a modern digital club?"
+- "Benefits of exclusive membership platforms"
+- "How 6 Club creates a premium experience"
+
+---
+
+### 6. Testimonials / Community Feel:
+Add realistic testimonials (generic, not fake claims)
+Focus on experience, not money.
+
+---
+
+### 7. Contact / Apply Section:
+Simple form:
+- Name
+- Email
+- Message
+CTA: "Request Membership"
+
+---
+
+### 8. Footer (VERY IMPORTANT):
+Include:
+- About Us
+- Contact Us
+- Privacy Policy
+- Terms & Conditions
+- Disclaimer
+
+---
+
+## Disclaimer (must include exactly):
+"This platform is designed for community engagement, lifestyle interaction, and informational purposes only. We do not support or promote gambling, betting, or any real-money activities."
+
+---
+
+## SEO & Ads Safety:
+Use keywords like:
+- premium club
+- exclusive membership platform
+- digital lifestyle community
+- private members club
+
+Avoid:
+- earn money
+- win cash
+- betting
+- gambling
+- rewards
+
+---
+
+## Goal:
+Create a trustworthy, premium, luxury-style club website that feels real, professional, and fully compliant with Google Ads policies.

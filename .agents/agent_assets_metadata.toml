@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "oenC9iVoDitd5yh5CwqC5"
+uri = "file://artifacts/6-club/public/hero-bg.png"
+type = "image"
+title = "luxury private lounge interior"
+
+[[generated]]
+id = "1FRO4AMdlDQXu1pAoH675"
+uri = "file://artifacts/6-club/public/atmosphere-1.png"
+type = "image"
+title = "moody architectural detail"
+
+[[generated]]
+id = "6vMc5xwzjVX_TMXnNx3Ja"
+uri = "file://artifacts/6-club/public/atmosphere-2.png"
+type = "image"
+title = "curated luxury detail"
